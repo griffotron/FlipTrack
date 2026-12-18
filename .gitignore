@@ -1,0 +1,8 @@
+# KiCad automatic backups
+PCB/FlipTrackV1/FlipTrackV1-backups/*.zip
+
+# KiCad footprint cache (rebuilt automatically)
+fp-info-cache
+
+# KiCad per-user project settings
+*.kicad_prl

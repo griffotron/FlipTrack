@@ -1,0 +1,6 @@
+// Copy this file to wifi_creds.h (which is not committed) and fill in your network.
+// Without wifi_creds.h the board starts its own access point "FlipTrack" instead (password "fliptrack", http://192.168.4.1/).
+#pragma once
+
+#define WIFI_SSID     "your network name"
+#define WIFI_PASSWORD "your network password"
